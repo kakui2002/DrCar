@@ -1,0 +1,19 @@
+menu "OpenDIAG CAN"
+
+    config OPENDIAG_CAN1_MCP2518FD
+        bool "Use SPI MCP2518FD for CAN1 (Board V2.2+)"
+        default y
+        help
+            Enables the dedicated SPI2 MCP2518FD CAN FD controller backend for
+            CAN1 on OpenDIAG V2.2 hardware (CS=IO6, INT=IO7, 40 MHz XTAL).
+            CAN0 uses the ESP32-S3 TWAI controller (IO4/IO5), allowing both
+            CAN buses to operate simultaneously.
+
+    config OPENDIAG_MCP2518FD_SPI_CRC
+        bool "Use CRC-protected SPI transfers for MCP2518FD config registers"
+        default y
+        help
+            Uses MCP2518FD WRITE_CRC / READ_CRC instructions with CRC-16
+            verification and retry for configuration-mode register writes.
+
+endmenu

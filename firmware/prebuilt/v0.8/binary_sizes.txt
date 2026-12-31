@@ -1,0 +1,7 @@
+OpenDIAG Firmware v0.8 Binary Sizes & Flash Offsets (ESP32-S3-WROOM-1-N16R8, 16MB DIO 80MHz, board V3.0)
+===========================================================================================
+File                            Bytes  Offset    
+bootloader.bin                  20640  0x0       
+partition-table.bin              3072  0x8000    
+ota_data_initial.bin             8192  0xf000    
+opendiag_fw.bin                839392  0x20000   

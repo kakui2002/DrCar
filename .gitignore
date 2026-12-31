@@ -1,0 +1,48 @@
+# KiCad local settings, backups and autosaves
+*.kicad_prl
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+*.bak
+_autosave-*
+\#auto_saved_files#
+fp-info-cache
+~*.lck
+*.lck
+
+# Firmware builds
+build/
+build-*/
+build_*/
+sdkconfig
+sdkconfig.old
+managed_components/
+.pio/
+*.o
+*.obj
+*.elf
+CMakeFiles/
+CMakeCache.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+*.key
+*.p12
+*.der
+*_priv.pem
+*.sig
+*.signed.bin
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

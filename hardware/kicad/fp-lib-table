@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name "OpenDIAG") (type "KiCad") (uri "${KIPRJMOD}/OpenDIAG.pretty") (descr "OpenDIAG project footprints"))
+)

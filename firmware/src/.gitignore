@@ -1,0 +1,30 @@
+# Build outputs
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# Signing private keys (NEVER commit private keys!)
+keys/
+*.pem
+*.key
+*.p12
+*.der
+*.sig
+*.signed.bin
+
+# Host test artifacts
+tests/test_runner
+tests/*.o
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Keep the included OTA verification public key tracked
+!keys/
+keys/*
+!keys/ota_signing_pub.pem

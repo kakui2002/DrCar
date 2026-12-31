@@ -1,0 +1,65 @@
+# OpenDIAG vehicle definition pack (.odp), format 1
+# =====================================================================
+# TEMPLATE for 长安 (Changan) Eado Plus / 逸动 PLUS - PLACEHOLDERS ONLY.
+# No manufacturer DID, scaling or DTC meaning in this file is known to be
+# real. Every value marked TODO must be filled from captured data or
+# licensed documentation before use. Do not treat any value here as fact.
+# 长安逸动 PLUS 模板：所有标 TODO 的值都是占位符，需通过实车采集或授权资料填写。
+# =====================================================================
+
+[pack]
+format = 1
+id = changan_eado_plus_template
+make = Changan
+model = Eado Plus (逸动 PLUS) TEMPLATE
+status = template
+note = TEMPLATE - all IDs are TODO placeholders
+# The values below are the standard ISO 15765-4 legislated OBD addresses of the
+# emissions ECU (0x7E0/0x7E8), used only as a starting point.
+[ecu ems]
+bus = can11
+req_id = 0x7E0
+resp_id = 0x7E8
+
+[ecu tcu]
+bus = can11
+# TODO: TCU request/response CAN IDs (0x7E1/0x7E9 below are the standard
+# ISO 15765-4 addresses of the legislated transmission ECU, a starting point only)
+req_id = 0x7E1
+resp_id = 0x7E9
+# TODO: VIN WMI/VDS prefix for Eado Plus.
+# The [match] section is intentionally omitted so this template is never
+# auto-selected by VIN until the real prefix has been filled in.
+# [match]
+# vin = TODO
+[signal todo_ems_example]
+ecu = ems
+service = 0x22
+id = 0x0000
+offset = 3
+length = 2
+byte_order = big
+scale = 1
+bias = 0
+unit =
+name_zh = TODO：待确认的发动机数据
+name_en = TODO: engine data to be confirmed
+name_ja = TODO：未確認のエンジンデータ
+
+[signal todo_tcu_example]
+ecu = tcu
+service = 0x22
+id = 0x0000
+offset = 3
+length = 1
+enum = todo_state
+name_zh = TODO：待确认的变速箱状态
+name_en = TODO: transmission state to be confirmed
+name_ja = TODO：未確認のトランスミッション状態
+
+[enum todo_state]
+0 = TODO | TODO | TODO
+1 = TODO | TODO | TODO
+
+[dtc]
+P0000 = TODO：厂商故障码含义 | TODO: manufacturer DTC meaning | TODO：メーカーDTCの意味

@@ -1,0 +1,5 @@
+324addf070d632a7c3e862edfb732bdab4c4d210456aa9f2caca0fa1b50e8795  production/OpenDIAG_V3.0_cable_JLCPCB.zip
+951a852b19955142c3413e539d83b2f6898639838589dee573b4890cdb5b9634  firmware/prebuilt/v0.8/bootloader.bin
+75878b95c63c253aeeecbf895c8f5ec928ba7790c4cc897624117ea61193b15c  firmware/prebuilt/v0.8/opendiag_fw.bin
+7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f  firmware/prebuilt/v0.8/ota_data_initial.bin
+49c2f6189b7b5e5282f9b197fa65dd35c80b11fef4d046602507c4db0cf83e7f  firmware/prebuilt/v0.8/partition-table.bin
